@@ -1,7 +1,7 @@
 <h1 align="center">ACINAR</h1>
 <p align="center">
   <b>Attention-Conditioned Instance Aggregation for Narrative Reporting</b><br>
-  <sub>Task 1 · Gated ABMIL → Qwen3-0.6B · prostate biopsy report generation</sub>
+  <sub> Gated ABMIL → Qwen3-0.6B · prostate biopsy report generation</sub>
 </p>
 
 ```
