@@ -1,0 +1,13 @@
+# Versions verified in the environment this was developed against
+# (python 3.11.9, Windows, NVIDIA RTX A1000 8.6 GB).
+# Only `bitsandbytes` is optional -- it is needed solely for `--load-4bit`.
+
+torch==2.13.0            # +cu130 build
+transformers==5.15.1
+peft==0.20.0
+accelerate
+numpy==2.4.6
+pandas==3.0.5
+sacrebleu==2.6.0
+rouge-score
+bitsandbytes==0.50.1     # optional: only for --load-4bit (QLoRA)

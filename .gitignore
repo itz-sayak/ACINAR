@@ -1,0 +1,31 @@
+# feature cache (regenerated on first run from the embedding CSVs)
+cache/
+
+# training runs: checkpoints, LoRA adapters, predictions
+runs/
+
+# datasets and model weights never belong in the repo
+data/
+*.pt
+*.pth
+*.safetensors
+*.npz
+*.npy
+
+# predictions
+predictions*.json
+*.partial.json
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# editors / os
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.~lock.*#
